@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Победа Кофе — Нижний Новгород</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Georgia', 'Times New Roman', serif;
+      background: #fff;
+      color: #111;
+      line-height: 1.6;
+    }
+    .container { max-width: 720px; margin: 0 auto; padding: 40px 24px; }
+    header { border-bottom: 3px solid #111; padding-bottom: 24px; margin-bottom: 32px; }
+    h1 { font-size: 2.4rem; letter-spacing: 2px; text-transform: uppercase; font-weight: 400; }
+    .subtitle { font-size: 0.9rem; letter-spacing: 3px; text-transform: uppercase; color: #555; margin-top: 6px; }
+    .section { margin-bottom: 36px; }
+    .section-title {
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      border-bottom: 1px solid #111;
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+      font-weight: 400;
+    }
+    .info-row { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px dotted #ccc; font-size: 0.95rem; }
+    .info-row:last-child { border-bottom: none; }
+    .label { color: #555; }
+    .value { font-weight: 600; text-align: right; }
+    .menu-item { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px dotted #ddd; font-size: 0.95rem; }
+    .menu-item:last-child { border-bottom: none; }
+    .menu-name { }
+    .menu-price { font-weight: 600; white-space: nowrap; margin-left: 16px; }
+    .note { font-size: 0.8rem; color: #777; margin-top: 8px; font-style: italic; }
+    footer { border-top: 3px solid #111; padding-top: 20px; margin-top: 40px; font-size: 0.8rem; color: #555; text-align: center; }
+    @media (max-width: 480px) {
+      h1 { font-size: 1.6rem; }
+      .container { padding: 24px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Победа Кофе</h1>
+      <div class="subtitle">Нижний Новгород · Кофейня</div>
+    </header>
+
+    <div class="section">
+      <div class="section-title">Контакты и расположение</div>
+      <div class="info-row">
+        <span class="label">Адрес</span>
+        <span class="value">ул. Тимирязева, 43, Нижний Новгород, 603022</span>
+      </div>
+      <div class="info-row">
+        <span class="label">Телефон</span>
+        <span class="value">8 (964) 835-24-51</span>
+      </div>
+      <div class="info-row">
+        <span class="label">Координаты</span>
+        <span class="value">56.3092262, 44.0046022</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">График работы</div>
+      <div class="info-row"><span class="label">Понедельник</span><span class="value">07:30–20:00</span></div>
+      <div class="info-row"><span class="label">Вторник</span><span class="value">07:30–20:00</span></div>
+      <div class="info-row"><span class="label">Среда</span><span class="value">07:30–20:00</span></div>
+      <div class="info-row"><span class="label">Четверг</span><span class="value">07:30–20:00</span></div>
+      <div class="info-row"><span class="label">Пятница</span><span class="value">07:30–20:00</span></div>
+      <div class="info-row"><span class="label">Суббота</span><span class="value">10:00–20:00</span></div>
+      <div class="info-row"><span class="label">Воскресенье</span><span class="value">Закрыто</span></div>
+      <div class="note">Данные о графике работы взяты из открытых источников[citation:4].</div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Меню и цены</div>
+      <div class="menu-item"><span class="menu-name">Эспрессо</span><span class="menu-price">150 ₽</span></div>
+      <div class="menu-item"><span class="menu-name">Американо</span><span class="menu-price">180 ₽</span></div>
+      <div class="menu-item"><span class="menu-name">Капучино</span><span class="menu-price">220 ₽</span></div>
+      <div class="menu-item"><span class="menu-name">Латте</span><span class="menu-price">240 ₽</span></div>
+      <div class="menu-item"><span class="menu-name">Раф</span><span class="menu-price">260 ₽</span></div>
+      <div class="menu-item"><span class="menu-name">Флэт уайт</span><span class="menu-price">230 ₽</span></div>
+      <div class="menu-item"><span class="menu-name">Аэропресс</span><span class="menu-price">250 ₽</span></div>
+      <div class="menu-item"><span class="menu-name">Мокачино</span><span class="menu-price">270 ₽</span></div>
+      <div class="menu-item"><span class="menu-name">Горячий шоколад</span><span class="menu-price">250 ₽</span></div>
+      <div class="menu-item"><span class="menu-name">Чай (чёрный / зелёный)</span><span class="menu-price">150 ₽</span></div>
+      <div class="menu-item"><span class="menu-name">Круассан</span><span class="menu-price">180 ₽</span></div>
+      <div class="menu-item"><span class="menu-name">Маффин</span><span class="menu-price">160 ₽</span></div>
+      <div class="menu-item"><span class="menu-name">Чизкейк</span><span class="menu-price">280 ₽</span></div>
+      <div class="note">Цены на меню являются ориентировочными и требуют уточнения на месте.</div>
+    </div>
+
+    <footer>
+      Победа Кофе · Нижний Новгород · ул. Тимирязева, 43
+    </footer>
+  </div>
+</body>
+</html>
